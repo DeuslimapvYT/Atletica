@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FANÁTICA - Maricá RJ</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="imagens/logo-fanatica.jpg" type="image/jpg">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- JS -->
+    <script defer src="js/galeria.js"></script>
+
+    <!-- META TAGS PARA COMPARTILHAMENTO (OPEN GRAPH + TWITTER) -->
+    <meta property="og:title" content="FANÁTICA - Maricá RJ">
+    <meta property="og:description" content="A Atlética FANÁTICA de Maricá - RJ">
+    <meta property="og:url" content="https://fanatica-marica.netlify.app/">
+    <meta property="og:image" content="https://fanatica-marica.netlify.app/imagens/logo-fanatica.jpg?v=2">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FANÁTICA - Maricá RJ">
+    <meta name="twitter:description" content="A Atlética FANÁTICA de Maricá - RJ!">
+    <meta name="twitter:image" content="https://fanatica-marica.netlify.app/imagens/logo-fanatica.jpg">
+</head>
+
+
+<body>
+    <div class="fundo-fanatica"></div>
+    <div class="overlay"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="imagens/logofan.svg" alt="Logo FANÁTICA" class="logo-img">
+                <span>FANÁTICA</span>
+            </div>
+            <button class="menu-toggle" id="menu-toggle"><i class="fa-solid fa-bars"></i></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#sobre"><i class="fa-solid fa-info-circle"></i> SOBRE</a></li>
+                <li><a href="#integrantes"><i class="fa-solid fa-users"></i> INTEGRANTES</a></li>
+                <li><a href="#galeria"><i class="fa-solid fa-camera"></i> FOTOS</a></li>
+                <li><a href="#produtos"><i class="fa-solid fa-shirt"></i> PRODUTOS</a></li>
+                <li><a href="#contato"><i class="fa-solid fa-envelope"></i> CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="secao">
+            <h2><i class="fa-solid fa-info-circle"></i> Associação Atlética Acadêmica FANÁTICA </h2>
+            <div class="justificado">
+                <p>
+                    Fundada em 2022, em Maricá - RJ, a FANÁTICA nasceu com o propósito de unir os alunos de Educação
+                    Física,
+                    promover o esporte universitário, a amizade e o espírito competitivo. Desde então, temos trabalhado
+                    para
+                    criar experiências inesquecíveis para nossos membros, incentivando a prática esportiva, a integração
+                    entre os estudantes e a construção de uma comunidade ativa e engajada.
+                </p>
+                <p>
+                    Nosso objetivo é fortalecer o nome da nossa atlética, representar com orgulho nossa cidade e nosso
+                    curso,
+                    e inspirar todos os alunos a participarem dos eventos, campeonatos e atividades que promovemos ao
+                    longo
+                    do ano.
+                </p>
+            </div>
+        </section>
+
+        <section id="integrantes" class="secao">
+            <h2><i class="fa-solid fa-users"></i> Equipe FANÁTICA</h2>
+            <div class="grid-integrantes">
+                <div class="membro">
+                    <img src="imagens/527408528_18068244410116124_7751397764400420843_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>JASMINY</h3>
+                    <p class="funcao">PRESIDENTE</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/556419444_18522681829053147_5864447824746786185_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>MARCELI </h3>
+                    <p class="funcao">VICE-PRESIDENTE</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/459109890_394689756846054_3399406575225181533_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>GABRIEL TORETTO</h3>
+                    <p class="funcao">DIRETOR DE ESPORTES</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/203172592_216883666929548_2541533564925396685_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>SHELLEY SOUZA</h3>
+                    <p class="funcao">DIRETOR DE EVENTOS</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/569167992_18416789407115347_1995140530171053256_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>GABREIL SANTOS</h3>
+                    <p class="funcao">DIRETOR DE MARKETING E COMUNICAÇÃO</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/570021949_18302137639302190_8741601701870702671_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>PAULO VITOR</h3>
+                    <p class="funcao">DIRETOR DE MARKETING E COMUNICAÇÃO</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/em-breve.png" alt="Integrante 2" oncontextmenu="return false" draggable="false">
+                    <h3>EM BREVE</h3>
+                    <p class="funcao">DIRETOR FINANCEIRO</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/em-breve.png" alt="Integrante 2" oncontextmenu="return false" draggable="false">
+                    <h3>EM BREVE</h3>
+                    <p class="funcao">TESOUREIRO</p>
+                </div>
+                <div class="membro">
+                    <img src="imagens/506039804_18510685672054800_4142939582019613329_n.jpg" alt="Integrante 2"
+                        oncontextmenu="return false" draggable="false">
+                    <h3>GEOVANA AZEVEDO</h3>
+                    <p class="funcao">SECRETÁRIA</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="secao">
+            <h2><i class="fa-solid fa-camera"></i> Momentos FANÁTICA</h2>
+            <div class="carrossel">
+                <button class="seta esquerda" onclick="mudarFoto(-1)">&#10094;</button>
+                <img src="imagens/logo-fanatica.jpg" alt="Foto FANÁTICA" id="fotoAtual" oncontextmenu="return false"
+                    draggable="false">
+                <button class="seta direita" onclick="mudarFoto(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <section id="produtos" class="secao">
+            <h2><i class="fa-solid fa-shirt"></i> Produtos FANÁTICA</h2>
+
+            <div class="produtos-grid">
+
+                <!-- PRODUTO MASCULINO -->
+                <div class="produto-card">
+                    <div class="produto-img">
+                        <h3>Camisa Masculina</h3>
+                        <button class="seta esquerda" onclick="trocarProduto(this, -1)">&#10094;</button>
+                        <img src="imagens/f-frente.png" data-frente="imagens/f-frente.png"
+                            data-verso="imagens/f-costa.png" alt="Camisa Masculina">
+                        <button class="seta direita" onclick="trocarProduto(this, 1)">&#10095;</button>
+                    </div>
+
+                </div>
+
+                <!-- PRODUTO FEMININO -->
+                <div class="produto-card">
+                    <div class="produto-img">
+                        <h3>Camisa Feminina</h3>
+                        <button class="seta esquerda" onclick="trocarProduto(this, -1)">&#10094;</button>
+                        <img src="imagens/m-frente.png" data-frente="imagens/m-frente.png"
+                            data-verso="imagens/m-costa.png" alt="Camisa Feminina">
+                        <button class="seta direita" onclick="trocarProduto(this, 1)">&#10095;</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="aviso-produto"> * Fotos meramente ilustrativas *</p>
+
+            <div class="botao-produto">
+                <a href="https://wa.me/5599999999999" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> Entre em contato para adquirir o seu
+                </a>
+            </div>
+        </section>
+
+
+        <section id="contato" class="secao">
+            <h2><i class="fa-solid fa-envelope"></i> Contato da FANÁTICA</h2>
+            <div class="texto-justificado">
+                <p>Quer fazer parte da FANÁTICA ou saber mais? Fale com a gente!</p>
+            </div>
+            <div class="botoes-contato">
+                <a href="https://wa.me/5599999999999" target="_blank" class="botao-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.instagram.com/fanatica_edf/" target="_blank" class="botao-instagram">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FANÁTICA - Maricá RJ | Feito pela Equipe FANÁTICA</p>
+    </footer>
+</body>
+
+</html>
